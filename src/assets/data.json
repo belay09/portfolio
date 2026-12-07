@@ -1,10 +1,11 @@
 {
     "profile": {
         "name": "Belay Sirak",
-        "bio": "With 5+ years of full-stack development experience, I am recognized as 🌟 Top Rated Plus on Upwork (Top 3%), with ✅ 100% Job Success. I focus on quality, reliability, and long-term client relationships 🤝 through scalable, user-focused solutions.",
+        "title": "Full-Stack Engineer & AI Automation | AI Agents, MCP, Nuxt & AWS",
+        "bio": "🚀 With 5+ years of experience as a Full-Stack Engineer & AI Automation specialist. 🏅 Top Rated Plus (Top 3% on Upwork) with ✅ 100% Job Success. I build production-ready AI automations and modern platforms — custom MCP servers, intelligent workflows, and scalable web apps for performance, data isolation, and long-term reliability.",
         "resume_url": "/belay_cv.pdf",
         "email": "belay1.sirak2.tsige3@gmail.com",
-        "url":"https://www.belay-sirak.tsige.com",
+        "url":"https://www.belay-sirak.com/",
         "image": "/images/pro.jpg",
         "upwork_url": "https://www.upwork.com/freelancers/~01c8eff5783c50d188",
         "accounts": {
@@ -27,29 +28,59 @@
     },
     "technical_skills": [
         {
+            "icon": "mdi:robot",
+            "category": "AI & Agentic Tools",
+            "description": "Custom MCP servers, AI agents, RAG architectures, and production automation workflows.",
+            "skills": [
+                "MCP",
+                "AI Agents",
+                "RAG",
+                "Pinecone",
+                "LangChain / LangGraph",
+                "OpenAI API",
+                "Anthropic API",
+                "n8n"
+            ]
+        },
+        {
             "icon": "material-symbols:web",
-            "category": "Web Development",
-            "description": "I specialize in creating dynamic web applications, managing frontend interfaces with modern technologies, and building responsive designs.",
+            "category": "Frontend",
+            "description": "Modern full-stack web platforms with strong UX and performance.",
             "skills": [
                 "Vue.js",
-                "Nuxt.js",
-                "React.js",
-                "Tailwind CSS",
-                "HTML5",
-                "CSS3",
-                "JavaScript"
+                "Nuxt 3",
+                "React",
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS"
             ]
         },
         {
             "icon": "mdi:database-cog",
-            "category": "Backend Development",
-            "description": "I have experience building and integrating backend systems using Node.js and databases like MongoDB and PostgreSQL.",
+            "category": "Backend & APIs",
+            "description": "High-throughput APIs and services for SaaS and automation systems.",
             "skills": [
                 "Node.js",
-                "ExpressJS",
+                "Express",
                 "Hasura GraphQL",
+                "Python (FastAPI)",
+                "Laravel (PHP)",
+                "Go"
+            ]
+        },
+        {
+            "icon": "mdi:cloud",
+            "category": "Cloud, Data & Infrastructure",
+            "description": "Secure multi-tenant designs and containerized cloud deployments.",
+            "skills": [
+                "PostgreSQL",
+                "Supabase",
+                "MySQL",
                 "MongoDB",
-                "PostgreSQL"
+                "AWS (ECS, EC2)",
+                "Docker",
+                "Git",
+                "Linux"
             ]
         }
     ],
@@ -65,26 +96,23 @@
     "work_experience": [
         {
             "icon": "ic:sharp-home-work",
-            "title": "Full Stack Developer at Minab IT Solutions",
+            "title": "Full-Stack Engineer & AI Automation at Minab IT Solutions",
             "period": "February 2022 - Present",
             "jobdesk": [
-                "Developed and maintained web application using Vue.js and Nuxt.js.",
-                "Integrated backend services with GraphQL using Hasura, and managed REST APIs with Node.js.",
-                "Collaborated in a team to ensure seamless integration between frontend and backend services."
+                "Built and maintained production web platforms with Vue 3, Nuxt 3, Node.js, and Hasura GraphQL.",
+                "Designed multi-tenant architectures with strong data isolation, audit trails, and secure API integrations.",
+                "Shipped reliable backend services and frontend experiences focused on performance and long-term maintainability."
             ]
         },
         {
             "icon": "ic:sharp-home-work",
-            "title": "Full Stack Developer at upwork",
-            "period": "January 2022 - Present",
+            "title": "Full-Stack Engineer & AI Automation (Upwork · Top Rated Plus)",
+            "period": "January 2021 - Present",
             "jobdesk": [
-              "Built and maintained responsive websites for various clients using Vue.js, Tailwind CSS, and Nuxt.js.",
-              "Provided ongoing support and maintenance to ensure websites remain up-to-date and optimized.",
-              "Collaborated with backend developers to integrate APIs into frontend applications.",
-              "Developed and maintained responsive websites for various clients using Vue.js, Tailwind CSS, and Nuxt.js.",
-              "Provided ongoing support and maintenance to ensure websites remain up-to-date and optimized.",
-              "Collaborated with backend developers to integrate APIs into frontend applications."
-          ]
+                "Delivered AI automations, custom MCP servers, and agentic workflows connecting OpenAI/Anthropic models to databases and internal tools.",
+                "Built document and workflow pipelines with OCR, vector search (Pinecone), structured LLM extraction, and background event handling.",
+                "Deployed containerized microservices on AWS (ECS/EC2) with Docker, focusing on production reliability and rapid iteration."
+            ]
         }
     ],
 

@@ -71,14 +71,21 @@ const toggleQRCode = () => {
                             >{{ profile.name }}</span
                         >
                     </h1>
+                    <p
+                        v-if="profile.title"
+                        class="pt-1 text-base font-semibold text-primary dark:text-primary-content md:text-lg"
+                    >
+                        {{ profile.title }}
+                    </p>
                 </header>
                 <p class="section-paragraph text-center lg:text-left text-base leading-8 text-slate-700 dark:text-slate-200">
                     {{ profile.bio }}
                 </p>
                 <div class="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+                    <span class="rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary dark:bg-primary/20 dark:text-primary-content">🚀 5+ Years Experience</span>
                     <span class="rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary dark:bg-primary/20 dark:text-primary-content">🏅 Top Rated Plus</span>
                     <span class="rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary dark:bg-primary/20 dark:text-primary-content">✅ 100% Job Success</span>
-                    <span class="rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary dark:bg-primary/20 dark:text-primary-content">🚀 Top 3% Talent</span>
+                    <span class="rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary dark:bg-primary/20 dark:text-primary-content">🤖 AI Agents & MCP</span>
                 </div>
                 <div
                     class="flex items-center justify-center gap-6 lg:justify-start"
@@ -214,17 +221,18 @@ const toggleQRCode = () => {
                     class="mb-6 text-center text-3xl font-bold md:text-left"
                     >✨ About Me</SectionTitle
                 >
-                <p class="section-paragraph mb-6 text-center md:text-left text-slate-700 dark:text-slate-200">
-                    💼 I help businesses turn ideas into modern web products
-                    with tailored solutions, responsive user experiences, and
-                    efficient backend systems. My approach combines clean code,
-                    clear communication, and on-time delivery ⏱️, with ongoing
-                    support 🔧 to keep projects fast, secure, and maintainable.
-                    I am passionate about future-proof solutions and long-term
-                    collaborations that create real business impact.
+                <p class="section-paragraph mb-4 text-center md:text-left text-slate-700 dark:text-slate-200">
+                    🤖 I build production-ready AI automations and modern full-stack platforms —
+                    not fragile prototypes. From custom MCP servers and intelligent background
+                    workflows to multi-tenant SaaS apps, I connect cutting-edge AI models with
+                    practical engineering for high performance and long-term reliability.
+                </p>
+                <p class="section-paragraph mb-4 text-center md:text-left text-slate-700 dark:text-slate-200">
+                    ⚙️ Focus: AI Agents & MCP · Vue/Nuxt/React · Document & workflow automation
+                    (OCR, Pinecone, n8n) · AWS microservices with Docker.
                 </p>
                 <p class="section-paragraph text-center md:text-left text-slate-700 dark:text-slate-200">
-                    ✅ 100% Job Success &nbsp; • &nbsp; 🌟 Top Rated Plus &nbsp; • &nbsp; 🚀 Top 3% Talent
+                    💡 Deterministic code for critical logic · Production-grade reliability · Rapid milestone delivery
                 </p>
             </div>
             <!-- Technologies Section -->
@@ -233,56 +241,27 @@ const toggleQRCode = () => {
         data-aos-duration="700">
                 <SectionTitle
                     class="pb-8"
-                    >💻 Technologies I Love Working With</SectionTitle
+                    >🛠️ Technical Stack</SectionTitle
                 >
                 <ul
                     class="flex flex-wrap justify-center gap-4 text-lg text-gray-600 md:justify-start"
                 >
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Vue.js
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Nuxt.js
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Tailwind CSS
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        TypeScript
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        JavaScript
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Laravel
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        PHP
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Node.js
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        ExpressJS
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        GraphQL
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        PostgreSQL
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        MySQL
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        MongoDB
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        Git
-                    </li>
-                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">
-                        ApexCharts
-                    </li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">MCP</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">AI Agents</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">RAG / Pinecone</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">LangChain</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">OpenAI / Anthropic</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">n8n</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Vue.js</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Nuxt 3</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">React / Next.js</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">TypeScript</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Node.js</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Hasura GraphQL</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Python / FastAPI</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">Go</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">PostgreSQL</li>
+                    <li class="rounded-lg bg-white px-4 py-2 shadow-md dark:bg-slate-800 dark:text-slate-100">AWS / Docker</li>
                 </ul>
             </div>
         </div>
